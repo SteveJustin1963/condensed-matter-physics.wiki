@@ -172,3 +172,5 @@ It's important to note that these calculations are only approximate, due to the 
 - https://en.wikipedia.org/wiki/Quantum_well
 - https://www.allaboutcircuits.com/news/quantum-radio-trials-push-for-more-sensitive-radio-frequency-hardware/
 - https://www.darpa.mil/news-events/2021-08-04
+- https://en.wikipedia.org/wiki/Rydberg_formula
+
