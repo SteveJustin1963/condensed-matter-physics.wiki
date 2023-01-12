@@ -110,11 +110,65 @@ Electromagnet -> Solenoid Coil, Switch
 Frequency Analyzer, Power Meter, Controller -> Resistors, Capacitors, Transistors
 Microwave Generator -> Waveguide, Power Amplifier, Phase Shifter
 
-
-
 It is worth noting that the development of a quantum transmitter is a complex task that would require a team of experts in various fields such as quantum mechanics, superconductivity, microwave engineering, and computer programming. Additionally, this is a cutting edge technology and it is not commercially available yet.
+
+## Rydberg sensors
+is a quantum RF sensors. These sensors have several advantages over traditional antenna-based receivers, such as not being affected by thermal noise and not having limitations on the size and shape of the antenna. Rydberg RF sensors work by sensing electronic fields using highly excited Rydberg quantum states. These quantum states have a high quantum number (n), typically around 100, which means that the electrons orbit much further away from the proton than in a ground-state atom. This increased distance makes them highly sensitive to electric fields, effectively acting as small antennas. The sensor uses lasers to excite the Rydberg atoms, which then respond to the presence of an electric field by changing their energy levels. These energy level changes can be detected and used to infer information about the electric field and the RF signals that it is carrying.
+
+One of the advantages of Rydberg sensors is that they do not have to contend with thermal noise, which can be a problem for traditional antenna-based receivers. Additionally, the performance of traditional receivers is greatly impacted by the size and shape of the antenna, while Rydberg sensors have no such limitations with respect to the received RF frequency wavelength. This decoupling of the aperture shape and RF frequency enables a Rydberg sensor to be programmed over a large frequency range, from MHz to THz.
+
+Rydberg RF sensors are primarily designed and used for receiving RF signals, as they rely on the highly excited Rydberg quantum states being sensitive to the electric field of the incoming RF signal. However, it is theoretically possible to use Rydberg atoms to transmit RF signals as well, by using lasers to change the energy levels of the atoms and thereby modulating the RF signal. However, this has not been demonstrated yet and is not the primary focus of the current Rydberg sensor research and development. Instead, the current focus is on developing Rydberg sensors for improved receiving capabilities, such as increasing sensitivity, bandwidth, and dynamic range as well as expanding the frequency range over which they can operate.
+
+## Rydberg RF sensors are typically made from a gas of atoms, 
+such as rubidium or cesium, that are held in a chamber or cell. Inside the cell, the atoms are excited to Rydberg states using lasers. The Rydberg atoms are then used to sense the electric field of the incoming RF signals. The sensor typically contains a chamber with the Rydberg atoms, lasers for exciting the atoms to Rydberg states, optics for directing the laser beams, and detectors for measuring the energy levels of the Rydberg atoms. The sensor also includes electronics to control the lasers, read out the detector signals, and process the data to extract information about the incoming RF signals.
+Additionally, the sensor may use other components such as filters, amplifiers, and other RF front-end components to clean and enhance the RF signals before they reach the Rydberg atoms. Overall, the Rydberg RF sensor is a combination of optical and electronic components, which work together to detect and analyze RF signals.
+
+## The Rydberg formula 
+is an empirical equation that describes the wavelength or frequency of spectral lines of hydrogen-like atoms (atoms with one electron, such as hydrogen, deuterium, and singly ionized helium) in terms of the principal quantum number, n. The formula was first derived by the Swedish physicist Johannes Rydberg in 1888. The formula is: `λ = R_H (1/n_f^2 - 1/n_i^2)` where λ is the wavelength, R_H is the Rydberg constant (1.097 x 10^7 m^-1), n_f is the final energy level (or the principal quantum number of the excited state), and n_i is the initial energy level (or the principal quantum number of the ground state). This formula allows to calculate the wavelength or frequency of a spectral line in hydrogen-like atoms, by measuring the final and initial energy level of an electron in the atom.
+
+Additionally, the Rydberg constant has been used to calculate the energy levels of Rydberg states of hydrogen-like atoms. The energy levels of Rydberg states can be calculated using the following formula:`E_n = -R_H(1/n^2)` where E_n is the energy level of the Rydberg state and n is the principal quantum number.
+
+The Rydberg constant is also used to calculate the ionization energy of the hydrogen-like atoms, which is the energy needed to remove an electron from the atom. `E_i = R_H(1/n_i^2)` where E_i is the ionization energy and n_i is the principal quantum number of the ground state.
+
+It's important to note that the Rydberg formula and related formulas are only approximate and do not take into account the fine and hyperfine structure of the atom and also does not apply to atoms with more than one electron.
+
+## Rubidium (Rb) 
+is a alkali metal and has an atomic number of 37, which means it has 37 protons and 37 electrons in its ground state. To apply the Rydberg formula to rubidium, we first need to know the Rydberg constant for rubidium, which is different from that of hydrogen. The Rydberg constant for rubidium can be calculated using the following formula:`R_Rb = R_infinity / (1 - (m_e / m_p))` where R_infinity is the Rydberg constant for hydrogen, m_e is the mass of the electron and m_p is the mass of the proton. 
+
+The Rydberg constant for hydrogen is R_infinity = 1.097 x 10^7 m^-1. Then we can use the Rydberg formula to calculate the wavelength of a spectral line in rubidium:` λ = R_Rb (1/n_f^2 - 1/n_i^2)` where λ is the wavelength, R_Rb is the Rydberg constant for rubidium, n_f is the final energy level (or the principal quantum number of the excited state), and n_i is the initial energy level (or the principal quantum number of the ground state).
+It's important to note that, for Rb, the Rydberg constant is specific to the isotope and the actual value of the Rydberg constant for Rubidium-85, for example, is R_Rb = 3.8104 x 10^15 m^-1
+
+Additionally, the energy levels of Rydberg states can be calculated using the following formula:`E_n = -R_Rb(1/n^2)` where E_n is the energy level of the Rydberg state and n is the principal quantum number.
+
+As for the ionization energy of the rubidium, it can be calculated using the following formula:`E_i = R_Rb(1/n_i^2)`
+
+## Cesium (Cs) , the same maths;
+is also an alkali metal and has an atomic number of 55, which means it has 55 protons and 55 electrons in its ground state. To apply the Rydberg formula to cesium, we first need to know the Rydberg constant for cesium, which is different from that of hydrogen. The Rydberg constant for cesium can be calculated using the following formula: `R_Cs = R_infinity / (1 - (m_e / m_p))` where R_infinity is the Rydberg constant for hydrogen, m_e is the mass of the electron and m_p is the mass of the proton.
+
+The Rydberg constant for hydrogen is R_infinity = 1.097 x 10^7 m^-1.
+Then we can use the Rydberg formula to calculate the wavelength of a spectral line in cesium:
+`λ = R_Cs (1/n_f^2 - 1/n_i^2)`
+where λ is the wavelength, R_Cs is the Rydberg constant for cesium, n_f is the final energy level (or the principal quantum number of the excited state), and n_i is the initial energy level (or the principal quantum number of the ground state).
+
+It's important to note that, for Cs, the Rydberg constant is specific to the isotope and the actual value of the Rydberg constant for cesium-133, for example, is R_Cs = 3.2898 x 10^15 m^-1
+
+Additionally, the energy levels of Rydberg states can be calculated using the following formula:
+`E_n = -R_Cs(1/n^2)`
+where E_n is the energy level of the Rydberg state and n is the principal quantum number.
+
+As for the ionization energy of the cesium, it can be calculated using the following formula:
+`E_i = R_Cs(1/n_i^2)`
+where E_i is the ionization energy and n_i is the principal quantum number of the ground state.
+
+It's important to note that these calculations are only approximate, due to the presence of relativistic and quantum mechanical effects and also does not take into account the fine and hyperfine structure of the atom.
+
+
+
+
+
 
 ## Ref
 - https://en.wikipedia.org/wiki/Particle_in_a_box
 - https://en.wikipedia.org/wiki/Quantum_well
-- 
+- https://www.allaboutcircuits.com/news/quantum-radio-trials-push-for-more-sensitive-radio-frequency-hardware/
+- https://www.darpa.mil/news-events/2021-08-04
