@@ -101,10 +101,10 @@ Overall, the application of quantum mechanics in a radio transmitter would allow
 - Implementing the control algorithms in hardware. This would involve using Matlab to design the necessary circuit diagrams and layout for the transmitter, and then building the physical device using the designed specifications.
 - Testing and fine-tuning the transmitter. This would involve using Matlab to analyze the performance of the transmitter and make adjustments as necessary to optimize its performance.
 
-[Block Diagram] 
+## [Block Diagram] 
 Power Converter -> Electromagnet -> Frequency Analyzer, Power Meter, Controller -> Microwave Generator -> Superconducting Circuit
 
-[Sub-Circuits Diagram] 
+## [Sub-Circuits Diagram] 
 Power Converter -> Transformer, Rectifier, Voltage Regulator
 Electromagnet -> Solenoid Coil, Switch
 Frequency Analyzer, Power Meter, Controller -> Resistors, Capacitors, Transistors
