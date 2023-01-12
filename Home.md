@@ -34,6 +34,26 @@ To determine the size of the third nanoparticle that will emit orange light with
 
 Keep in mind that this solution assumes that the energy levels of the electrons, the energy of the forbidden bandgap, and the other constants in the equation are known and fixed. If any of these values are unknown or variable, they will also need to be taken into account in the solution.
 
+##  Quantum mechanics of electrons in a radio wave receiver interact with and detect the radio waves.
+One way to understand this is through the concept of quantization of energy levels in a solid. In a radio wave receiver, the electrons in the antenna and other components of the receiver can be modeled as a system of interacting particles in a solid. The energy levels of these electrons can be described by the equation hc/lambda = (m^2 - n^2)h^2/(8mcL^2) + E(g), where h is Planck's constant, c is the speed of light, lambda is the wavelength of the radio wave, m and n are quantum numbers, L is the length of the antenna and E(g) is the electron's energy in the ground state.
+
+As radio waves with different frequencies (and therefore different wavelengths) pass through the receiver, they interact with the electrons in the antenna and cause transitions between energy levels. These transitions can be described by the principles of quantum mechanics, specifically the selection rules for transitions between energy levels. The strength of these transitions depends on the overlap between the radio wave's electric field and the electron's wave function. To detect the radio wave, the receiver must be able to amplify the signal caused by these transitions. This can be done through a process called electron tunneling, where electrons in the receiver move from one energy level to another, creating a current that can be amplified and detected.
+
+In a radio wave receiver, the electrons in the antenna are initially in a ground state, with energy levels defined by the equation `E(n) = (n^2 * h^2) / (8mL^2)`, where n is the quantum number, h is Planck's constant, m is the mass of the electron and L is the length of the antenna. When a radio wave with frequency f is incident on the antenna, it causes the electrons in the antenna to oscillate at the same frequency, resulting in an alternating current.
+
+However, in order for the radio wave to be detected, the electrons must be able to transition to a higher energy level. This process is known as electron tunneling, where an electron can move from one energy level to another, despite not having enough energy to do so according to classical physics.
+
+The probability of an electron tunneling from one energy level to another can be described mathematically using the equation:
+```
+P = (1/h) * (2m/h^2)^(3/2) * (V^2) * exp(-2m(V^2)/(h^2))
+```
+where P is the probability of tunneling, m is the mass of the electron, V is the potential energy difference between the two energy levels, and h is Planck's constant.
+
+As the radio wave oscillates at a certain frequency, the electrons in the antenna will also oscillate at the same frequency, resulting in a current that can be amplified and detected. This process can be described mathematically using the equations of quantum mechanics, such as the Schrödinger equation, which describes the time evolution of the wave function of the electron. By understanding and utilizing the principles of quantum mechanics in the design and operation of radio wave receivers, scientists and engineers are able to improve their sensitivity and performance.
+
+
+
+
 ## Ref
 - https://en.wikipedia.org/wiki/Particle_in_a_box
 - https://en.wikipedia.org/wiki/Quantum_well
